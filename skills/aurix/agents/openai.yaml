@@ -1,0 +1,8 @@
+interface:
+  display_name: "Aurix"
+  short_description: "Dirección de diseño y frontend de nivel estudio"
+  brand_color: "#B8892B"
+  default_prompt: "Usa $aurix para revisar este proyecto y recomendarme el siguiente paso de diseño."
+
+policy:
+  allow_implicit_invocation: true

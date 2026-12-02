@@ -1,0 +1,39 @@
+id,need,keywords,library,stack,when,avoid_when,notes
+motion-general,Animación general de componentes,animacion animar transicion salida desmontar layout compartido react vue,Motion (motion.dev; antes Framer Motion),react vue js,"entradas/salidas al desmontar, layout animado, resortes, gestos",una transición de opacidad o color: CSS basta,revisa package.json: suele estar instalada
+motion-timeline,Secuencias largas y storytelling con scroll,timeline secuencia scroll storytelling scrolltrigger narrativa landing,GSAP,js cualquiera,"coreografías largas, scroll narrativo, SVG complejo",microinteracciones de producto,no mezclar con otra librería de movimiento en el mismo elemento
+auto-animate,Animar listas que cambian sin configurar,lista agregar quitar reordenar automatico simple,AutoAnimate (@formkit/auto-animate),react vue svelte js,listas y acordeones con una línea de código,coreografía fina o resortes con control,muy pequeño
+spring-physics,Física de resortes declarativa,resorte spring fisica natural,react-spring,react,animaciones basadas solo en física,si ya hay Motion en el repo,
+view-transitions,Transiciones entre vistas o elementos compartidos,transicion pagina vista elemento compartido navegar,Nativo: View Transitions API,web,navegación y cambios de estado con continuidad visual,—,sin dependencia; mejora progresiva
+number-flow,Números que cambian animados,numero contador precio cifra animado cambia,NumberFlow (@number-flow/react y variantes),react vue svelte js,"precios, contadores, métricas que se actualizan",cifras que se leen en tablas densas,usa tabular-nums
+toast,Notificaciones toast,toast notificacion aviso snackbar mensaje,Sonner,react,"toasts apilables accesibles, con estados de promesa",mensajes que requieren acción (usa diálogo o banner),
+command-palette,Paleta de comandos (Ctrl/Cmd+K),comandos buscar cmdk paleta atajo teclado,cmdk,react,menú de comandos con búsqueda difusa,listas cortas: un menú normal,
+headless-primitives,"Primitivas accesibles sin estilo (diálogo, menú, popover, tabs)",dialogo modal menu popover tabs accesible headless primitivas,Radix UI · React Aria · Base UI,react,componentes interactivos con foco y ARIA resueltos,si el repo ya usa otra: no mezcles,React Aria: lo más completo en accesibilidad e i18n
+component-kit,Componentes copiados al repo y editables,componentes kit biblioteca ui shadcn tailwind,shadcn/ui,react tailwind,arrancar rápido con código propio,cuando el diseño debe ser de otro mundo sin rehacer los estilos,es un punto de partida: cámbiale el look o se verá genérico
+positioning,Posicionar tooltips y popovers,tooltip popover posicion flotante anclar,Floating UI,js react vue,posicionamiento con colisiones y volteo,si las primitivas ya lo incluyen; o CSS anchor positioning donde haya soporte,
+virtualization,Listas y tablas muy largas,virtualizar lista larga miles filas rendimiento scroll,TanStack Virtual · virtua,react vue svelte solid,más de ~200 filas complejas,listas cortas,
+drag-drop,Arrastrar y soltar / reordenar,arrastrar soltar drag drop reordenar kanban,dnd-kit · Pragmatic drag and drop,react / js,"reordenar listas, kanban, con soporte de teclado",un solo slider: Pointer Events,ofrece siempre alternativa por teclado
+sortable-vanilla,Reordenar sin framework,ordenar arrastrar vanilla sin framework,SortableJS,js,sitios sin React,apps React (usa dnd-kit),
+forms,Formularios complejos,formulario form validacion campos,React Hook Form · TanStack Form,react,"muchos campos, validación, rendimiento",un formulario de 2 campos: HTML nativo,
+validation,Validación de esquemas,validar esquema tipos zod,Zod · Valibot,ts js,"validar en el borde (formularios, API)",—,Valibot si el peso importa
+server-state,"Datos del servidor, caché y reintentos",fetch datos cache servidor consulta,TanStack Query · SWR,react vue,"datos remotos con caché, estados de carga y error",datos estáticos,
+client-state,Estado global del cliente,estado global store,Zustand · Jotai,react,estado compartido entre muchos componentes,estado local: useState,
+charts-react,Gráficos en React,grafico chart barras lineas react dashboard,Recharts · visx,react,dashboards estándar (Recharts) o a medida (visx),miles de puntos (usa ECharts o canvas),
+charts-heavy,Gráficos con muchos datos o en cualquier framework,grafico grande datos miles canvas mapa calor,Apache ECharts,js cualquiera,"volúmenes grandes, mapas de calor, interacción rica",un sparkline (SVG a mano),
+charts-explore,Gráficos exploratorios rápidos,grafico exploratorio analisis rapido,Observable Plot · Chart.js,js,exploración y gráficos simples,—,
+tables,"Tablas con orden, filtro y paginación",tabla grid ordenar filtrar paginar columnas,TanStack Table · AG Grid,react vue js,TanStack: sin estilo y ligero; AG Grid: tipo hoja de cálculo,tablas pequeñas estáticas,
+dates,Fechas y zonas horarias,fecha hora zona horaria formato,Intl nativo · date-fns · Temporal (donde haya soporte),js,formatos y cálculos de fechas,—,formatea con Intl.DateTimeFormat antes de añadir nada
+date-picker,Selector de fechas,calendario selector fecha rango,React Aria DatePicker · react-day-picker,react,"rangos, accesibilidad, i18n",una fecha simple: input type=date,
+carousel,Carrusel,carrusel slider galeria deslizar,Embla Carousel,react vue js,carruseles táctiles ligeros,contenido importante (los carruseles se ignoran),
+icons,Iconos,iconos icon set svg,Lucide · Phosphor · Tabler,cualquiera,un solo set coherente en todo el producto,mezclar sets,
+rich-animation-assets,Ilustraciones animadas e interactivas,ilustracion animada interactiva lottie rive personaje,Rive · Lottie (dotLottie),cualquiera,personajes y estados animados diseñados,iconos simples (CSS/SVG),Rive admite interacción por estados
+smooth-scroll,Scroll suavizado,scroll suave inercia smooth,Lenis,js,experiencias inmersivas que lo justifiquen,productos y lectura: secuestra el scroll nativo,respeta reduced-motion
+rich-text,Editor de texto enriquecido,editor texto enriquecido wysiwyg markdown,Tiptap · Lexical,react js,edición de documentos,un textarea basta,
+maps,Mapas,mapa geografico tiles marcadores,MapLibre GL JS · Leaflet,js,mapas vectoriales (MapLibre) o simples (Leaflet),una ubicación fija: imagen estática,
+three-d,3D en la web,3d webgl escena modelo,three.js · React Three Fiber,js react,escenas 3D con propósito,decoración pesada en productos,
+i18n,Internacionalización,idioma traduccion i18n plural,Intl nativo · i18next · FormatJS,js react,"textos traducidos, plurales, formatos",—,
+panels,Paneles redimensionables,panel dividir redimensionar split,react-resizable-panels,react,editores y herramientas con paneles,—,
+otp,Campo de código de un solo uso,otp codigo verificacion pin,input-otp,react,códigos de verificación accesibles y pegables,—,usa autocomplete=one-time-code
+syntax,Resaltado de código,codigo resaltar sintaxis bloque,Shiki,js,documentación y bloques de código,—,puede ejecutarse en build
+fuzzy-search,Búsqueda difusa en el cliente,buscar difuso filtrar cliente,Fuse.js,js,buscar en listas medianas en el cliente,grandes volúmenes: búsqueda en servidor,
+confetti,Celebración puntual,confeti celebracion exito,canvas-confetti,js,un momento de éxito poco frecuente,acciones frecuentes,respeta reduced-motion
+native-framework-motion,Animación en Svelte o Vue sin librería,svelte vue transicion nativa,Nativo: svelte/transition · Transition de Vue,svelte vue,entradas y salidas comunes,—,añade una librería solo si lo nativo no alcanza

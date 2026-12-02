@@ -1,0 +1,66 @@
+id,name,heading,body,mono,mood,best_for,scripts,saturated
+caslon-work,Institucional clásico,Libre Caslon Text,Work Sans,,confiable sobrio clásico,legal sector público consultoras,latin,no
+gloock-hanken,Editorial moderno,Gloock,Hanken Grotesk,,contraste editorial actual,medios cultura marcas de autor,latin,no
+instrument-geist,Serif fina + precisión,Instrument Serif,Geist,Geist Mono,elegante técnico contemporáneo,producto premium estudios portafolios,latin,no
+bodoni-albert,Moda,Bodoni Moda,Albert Sans,,alto contraste lujo moda,moda joyería revistas,latin,no
+youngserif-figtree,Cálido cercano,Young Serif,Figtree,,amable cálido artesanal,cafeterías alimentación bienestar,latin,no
+literata-public,Lectura larga,Literata,Public Sans,,lectura serio claro,blogs docs informes,latin,no
+sourceserif-sourcesans,Documentación,Source Serif 4,Source Sans 3,Source Code Pro,neutral legible técnico,documentación wikis academia,latin cyrillic greek,no
+spectral-karla,Literario,Spectral,Karla,,literario sereno,editoriales poesía newsletters,latin,no
+garamond-manrope,Lujo literario,EB Garamond,Manrope,,clásico refinado,hoteles vinos libros,latin,no
+frankruhl-onest,Noticias,Frank Ruhl Libre,Onest,,periodístico firme,noticias medios digitales,latin hebrew,no
+petrona-schibsted,Periodismo actual,Petrona,Schibsted Grotesk,,informativo moderno,medios análisis newsletters,latin,no
+brygada-redhattext,Cultura,Brygada 1918,Red Hat Text,,cultural histórico,museos teatros archivos,latin,no
+alegreya-pair,Humanista,Alegreya,Alegreya Sans,,humanista cálido,educación ong libros,latin,no
+vollkorn-chivo,Robusto,Vollkorn,Chivo,,robusto honesto,agricultura cerveza oficios,latin,no
+zillaslab-rubik,Técnico amable,Zilla Slab,Rubik,,amable técnico,herramientas open source comunidades,latin,no
+bitter-mulish,Servicio público,Bitter,Mulish,,claro cívico,gobierno municipios trámites,latin,no
+cinzel-manrope,Clásico grabado,Cinzel,Manrope,,solemne grabado,vinos iglesias aniversarios,latin,no
+italiana-jost,Spa,Italiana,Jost,,etéreo sereno,spa belleza bodas,latin,no
+bigshoulders-barlow,Industrial deportivo,Big Shoulders Display,Barlow,,fuerza industrial,deportes construcción logística,latin,no
+bebas-archivo,Cartel,Bebas Neue,Archivo,,cartel impacto,eventos conciertos gimnasios,latin,no
+archivoblack-archivo,Suizo audaz,Archivo Black,Archivo,,suizo directo,agencias b2b manifiestos,latin,no
+bricolage-figtree,Creativo,Bricolage Grotesque,Figtree,,creativo con carácter,estudios startups no genéricas,latin,no
+unbounded-onest,Expresivo,Unbounded,Onest,,expresivo futurista,eventos web3 música,latin cyrillic,no
+fredoka-nunito,Infantil,Fredoka,Nunito,,redondo alegre,infancia juegos educativos,latin,no
+baloo-lexend,Aprender,Baloo 2,Lexend,,amable legible,educación primaria lectura,latin devanagari,no
+lexend-pair,Lectura accesible,Lexend,Lexend,,legible accesible,dislexia educación formularios,latin,no
+atkinson-pair,Hiperlegible,Atkinson Hyperlegible Next,Atkinson Hyperlegible Next,Atkinson Hyperlegible Mono,máxima legibilidad,salud gobierno mayores,latin,no
+geist-pair,Producto preciso,Geist,Geist,Geist Mono,preciso neutro,saas dev tools dashboards,latin,no
+hanken-jetbrains,Herramienta dev,Hanken Grotesk,Hanken Grotesk,JetBrains Mono,técnico limpio,ides apis observabilidad,latin,no
+martian-geist,Terminal moderna,Martian Mono,Geist,Martian Mono,técnico expresivo,cli dev tools hackathons,latin,no
+familjen-azeret,Datos,Familjen Grotesk,Familjen Grotesk,Azeret Mono,analítico,analítica finanzas monitoreo,latin,no
+sora-onest,Fintech,Sora,Onest,,confiable moderno,fintech pagos seguros,latin,no
+redhat-pair,Corporativo amable,Red Hat Display,Red Hat Text,Red Hat Mono,corporativo cercano,b2b enterprise rrhh,latin,no
+wix-pair,SaaS neutral,Wix Madefor Display,Wix Madefor Text,,neutral pulido,saas plataformas,latin,no
+funnel-pair,Startup,Funnel Display,Funnel Sans,,energético actual,startups lanzamientos,latin,no
+host-literata,Grotesca + lectura,Host Grotesk,Literata,,editorial digital,newsletters conocimiento,latin,no
+epilogue-sourceserif,Ensayo,Epilogue,Source Serif 4,,ensayo crítico,think tanks investigación,latin,no
+golos-pair,Cirílico,Golos Text,Golos Text,,neutral multilingüe,productos con ruso/ucraniano,latin cyrillic,no
+bevietnam-pair,Vietnamita,Be Vietnam Pro,Be Vietnam Pro,,limpio multilingüe,productos en vietnamita,latin vietnamese,no
+shippori-notojp,Japonés elegante,Shippori Mincho,Noto Sans JP,,elegante japonés,marcas y editorial en japonés,japanese,no
+zenkaku-pair,Japonés moderno,Zen Kaku Gothic New,Zen Kaku Gothic New,,moderno japonés,apps en japonés,japanese,no
+notosc-pair,Chino,Noto Serif SC,Noto Sans SC,,claro chino,productos en chino simplificado,chinese,no
+nanum-notokr,Coreano,Nanum Myeongjo,Noto Sans KR,,sereno coreano,productos en coreano,korean,no
+naskh-readex,Árabe,Noto Naskh Arabic,Readex Pro,,legible árabe,productos en árabe (rtl),arabic,no
+frankruhl-hebrew,Hebreo,Frank Ruhl Libre,Noto Sans Hebrew,,editorial hebreo,productos en hebreo (rtl),hebrew,no
+anuphan-sarabun,Tailandés,Anuphan,Sarabun,,limpio tailandés,productos en tailandés,thai,no
+caveat-nunitosans,Manuscrito,Caveat,Nunito Sans,,cercano boceto,comunidades educación notas,latin,no
+pixelify-martian,Pixel,Pixelify Sans,Martian Mono,,retro juego,juegos indie,latin,no
+orbitron-chakra,Sci-fi HUD,Orbitron,Chakra Petch,Share Tech Mono,futurista hud,juegos espacio drones,latin,no
+righteous-nunitosans,Retro 70s,Righteous,Nunito Sans,,retro optimista,música vintage restaurantes,latin,no
+abril-work,Editorial lúdico,Abril Fatface,Work Sans,,revista audaz,revistas campañas,latin,no
+shrikhand-nunito,Comida divertida,Shrikhand,Nunito,,goloso alegre,postres comida rápida helados,latin,no
+dela-mplus,Pop japonés,Dela Gothic One,M PLUS 1p,,pop audaz,anime juegos música,latin japanese,no
+gelasio-figtree,Serif sobria,Gelasio,Figtree,,sobrio cálido,consultorios inmobiliaria,latin,no
+besley-albert,Victoriano moderno,Besley,Albert Sans,,carácter histórico,cervecerías barberías marcas heritage,latin,no
+inter-only,Inter para todo,Inter,Inter,,neutro por defecto,(saturada) solo si el brief la fija,latin cyrillic greek,yes
+fraunces-inter,Fraunces + Inter,Fraunces,Inter,,cálido editorial,(saturada) la elección por defecto de muchos generadores,latin,yes
+playfair-sourcesans,Playfair + Source Sans,Playfair Display,Source Sans 3,,elegante clásico,(saturada),latin,yes
+spacegrotesk-spacemono,Space Grotesk + Mono,Space Grotesk,Space Grotesk,Space Mono,tech,(saturada),latin,yes
+dmserif-dmsans,DM Serif + DM Sans,DM Serif Display,DM Sans,,elegante simple,(saturada),latin,yes
+instrument-sans-pair,Instrument Sans,Instrument Serif,Instrument Sans,,moderno,(saturada en sans),latin,yes
+syne-inter,Syne + Inter,Syne,Inter,,arte,(saturada),latin,yes
+outfit-pair,Outfit,Outfit,Outfit,,geométrico amable,(saturada),latin,yes
+jakarta-pair,Plus Jakarta Sans,Plus Jakarta Sans,Plus Jakarta Sans,,saas amable,(saturada),latin,yes
+poppins-pair,Poppins,Poppins,Poppins,,geométrico,(saturada),latin,yes

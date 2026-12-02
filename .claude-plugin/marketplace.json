@@ -1,0 +1,14 @@
+{
+  "name": "aurix",
+  "description": "Aurix: skill de dirección de diseño y frontend para Claude Code y Codex.",
+  "owner": {
+    "name": "Guido Antonio Pérez Zelaya"
+  },
+  "plugins": [
+    {
+      "name": "aurix",
+      "source": "./",
+      "description": "Dirección de diseño y desarrollo frontend de nivel estudio, con generador de design system, escáner anti-slop y 31 comandos."
+    }
+  ]
+}

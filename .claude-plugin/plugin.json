@@ -1,0 +1,10 @@
+{
+  "name": "aurix",
+  "version": "1.0.0",
+  "description": "Dirección de diseño y desarrollo frontend de nivel estudio: dirección de arte anclada en el sujeto, generador de design system con contraste verificado, 31 comandos, escáner anti-slop de 59 reglas y verificación con evidencia.",
+  "author": {
+    "name": "Guido Antonio Pérez Zelaya"
+  },
+  "license": "MIT",
+  "keywords": ["design", "frontend", "ui", "ux", "design-system", "accessibility", "motion", "skill"]
+}

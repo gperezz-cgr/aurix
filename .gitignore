@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# salidas de prueba del generador
+design/
+aurix-preview.html
+aurix-variants.html
+.aurix/

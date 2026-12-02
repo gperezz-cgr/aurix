@@ -1,0 +1,22 @@
+id,data,keywords,best,alternatives,avoid,a11y
+trend,Tendencia en el tiempo,tendencia tiempo evolución serie temporal,línea,área (una serie); barras (pocos puntos),área apilada con muchas series,etiquetado directo de series; tabla alternativa
+compare,Comparar categorías,comparar categorías ranking,barras horizontales ordenadas,lollipop; dot plot,barras 3d; pie,valores en las barras; orden por valor
+part-whole,Parte del todo,proporción porcentaje composición,barra apilada al 100%,treemap; waffle,pie con más de 5 partes,etiquetas directas; patrones además de color
+distribution,Distribución,distribución histograma dispersión estadística,histograma,box plot; violín; strip plot,medias sin dispersión,describir mediana y rango en texto
+correlation,Correlación,correlación relación variables dispersión,dispersión,bubble (con cuidado); heatmap de correlación,conectar puntos sin orden,tooltip con teclado; resumen textual
+geo,Datos geográficos,mapa geografía región país,coropleta normalizada (tasas),mapa de símbolos proporcionales,conteos brutos en coropleta,tabla por región; no solo color
+funnel,Embudo,embudo conversión pasos flujo,barras horizontales por paso con % de paso,sankey simple,embudos 3d decorativos,porcentajes en texto
+target,Desempeño vs meta,meta objetivo kpi cumplimiento,bullet chart,barra con línea de meta,gauges y velocímetros,valor y meta en texto
+forecast,Pronóstico,pronóstico predicción proyección,línea con banda de incertidumbre,abanico de escenarios,línea de pronóstico sin distinguir de lo real,estilo distinto para lo proyectado + leyenda
+anomaly,Anomalías,anomalías alertas desviaciones,línea con puntos marcados y banda normal,tabla de eventos,colores de alarma en todo,anotaciones textuales de cada anomalía
+hierarchy,Jerarquía,jerarquía árbol niveles anidado,árbol colapsable,treemap; sunburst (pocos niveles),sunburst profundo,navegación con teclado; breadcrumbs
+flow,Flujos,flujo origen destino movimientos,sankey,diagrama de cuerdas (pocos nodos),sankey con decenas de nodos,tabla de flujos
+cumulative,Cambios acumulados,acumulado contribución puente,cascada (waterfall),barras apiladas,líneas,valores en cada paso
+multivariable,Comparación multivariable,multivariable perfiles atributos,small multiples,coordenadas paralelas; tabla con heatmap,radar con muchas series,tabla alternativa
+ohlc,Trading OHLC,acciones velas trading precios,velas,línea de cierre + volumen,velas sin volumen ni zoom,valores al foco; no solo verde/rojo
+network,Red / relaciones,red nodos relaciones grafo,grafo de fuerza (pocos nodos),matriz de adyacencia,grafo con cientos de nodos sin filtro,lista de conexiones
+realtime,Streaming en tiempo real,tiempo real streaming live métricas,línea con ventana deslizante,sparkline + valor actual,animación continua sin pausa,botón de pausa; región aria-live moderada
+percentage,Porcentaje único,porcentaje progreso completitud,número + barra simple,waffle,anillo de progreso como decoración,texto del porcentaje
+ranking-time,Ranking en el tiempo,ranking posiciones cambio de posición,bump chart,slope chart,barras animadas largas,tabla con cambio de posición
+calendar-heat,Actividad por día,actividad calendario contribuciones frecuencia,heatmap de calendario,barras por semana,escala de color sin leyenda,valores al foco; escala secuencial accesible
+sentiment,Sentimiento,sentimiento opinión encuesta likert,barras divergentes,barras apiladas centradas,emojis como datos,etiquetas y porcentajes
